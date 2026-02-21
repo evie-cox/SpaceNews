@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpaceNews.api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d055e544561c8b2ddebc65418942ef8178cd9ba")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpaceNews.api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpaceNews.api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
